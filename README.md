@@ -1,19 +1,25 @@
-# Local Video Player: A Free, Private Video Player for Your Browser
+# 🎥 Local Video Player: A Free, Private Video Player for Your Browser
 
-[![Try it online](https://img.shields.io/badge/Try%20it-online-f3c669?style=for-the-badge)](https://abduldevhub.github.io/Local-Video-Player/)
-[![Chrome extension](https://img.shields.io/badge/Chrome-extension-5b8cff?style=for-the-badge&logo=googlechrome&logoColor=white)](#install-the-chrome-extension)
-[![Latest release](https://img.shields.io/github/v/release/AbdulDevHub/Local-Video-Player?style=for-the-badge)](https://github.com/AbdulDevHub/Local-Video-Player/releases/latest)
-[![MIT License](https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge)](LICENSE)
+[<img src="images/screenshot-player.png" alt="Local Video Player playing a video with subtitles and the playlist open" width="100%">](https://abduldevhub.github.io/Local-Video-Player/)
+
+[![Live Site](https://img.shields.io/badge/try%20it-online-2ea44f?style=for-the-badge)](https://abduldevhub.github.io/Local-Video-Player/)
+[![Download](https://img.shields.io/badge/download-extension-4285F4?logo=googlechrome&logoColor=white&style=for-the-badge)](https://github.com/AbdulDevHub/Local-Video-Player/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/AbdulDevHub/Local-Video-Player?style=for-the-badge)](https://github.com/AbdulDevHub/Local-Video-Player/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
+
+---
+
+## 🧭 Project Overview
 
 Play MP4, MKV, WebM, MP3 and other files from your computer, straight in the browser. Nothing is uploaded. It remembers where you stopped, plays whole folders as a playlist, shows SRT/VTT subtitles, goes up to 16× speed and boosts quiet audio to 500%.
 
 Use it as a **website** (installable, works offline) or as a **Chrome extension**. Both run the same code.
 
-**[▶ Open Local Video Player](https://abduldevhub.github.io/Local-Video-Player/)**
+**Contents** | <a href="#-features"><kbd>✨ Features</kbd></a> <a href="#-installation"><kbd>📦 Install</kbd></a> <a href="#️-keyboard-shortcuts"><kbd>⌨️ Shortcuts</kbd></a> <a href="#-privacy"><kbd>🔒 Privacy</kbd></a> <a href="#-development"><kbd>🚀 Development</kbd></a> <a href="#-project-structure"><kbd>📁 Structure</kbd></a>
 
-![Local Video Player playing a video with subtitles and the playlist open](images/screenshot-player.png)
+---
 
-## Features
+## ✨ Features
 
 - **Single or Gallery start screen:** a switch at the top left picks between the drop zone and Gallery view. Gallery shows every video in a folder with a thumbnail, its length and how far you got (only the folder itself, not its subfolders). Search by name (press <kbd>/</kbd>) and sort by name, last viewed, date added, duration or in progress. In Chrome and Edge your recent folders are remembered, so after a refresh you can reopen one with a click instead of browsing to it again.
 - **Resume where you stopped:** your position and speed are saved for every file.
@@ -30,22 +36,32 @@ Use it as a **website** (installable, works offline) or as a **Chrome extension*
 - **Integrates with your system's media controls** (play/pause, skip, next/previous track).
 - **Album art** from MP3 files is shown while the audio plays.
 
+---
+
+## 📸 Screenshots
+
 ![Start screen in Gallery view, showing a folder of videos with progress](images/screenshot-home.png)
 
-## Use It Online
+---
+
+## 📦 Installation
+
+### Use It Online
 
 Open **<https://abduldevhub.github.io/Local-Video-Player/>**, then drop a video onto the page or click **Choose files**. To install it as an app, use **Install app** on the start screen (Chrome/Edge), or *Add to Dock* / *Add to Home Screen* in Safari.
 
 It works in Chrome, Edge, Firefox and Safari. Chrome and Edge get the extras: a remembered Gallery folder, folder picking and *Open with* for the installed app.
 
-## Install the Chrome Extension
+### Install the Chrome Extension
 
 1. Download `local-video-player-extension.zip` from the [latest release](https://github.com/AbdulDevHub/Local-Video-Player/releases/latest) and unzip it, or clone this repository.
 2. Go to `chrome://extensions/` and switch on **Developer mode** (top right).
 3. Click **Load unpacked** and select the unzipped folder.
 4. Click the extension's icon or press <kbd>Alt</kbd>+<kbd>V</kbd> to open the player. You can change the shortcut at `chrome://extensions/shortcuts`.
 
-## Keyboard Shortcuts
+---
+
+## ⌨️ Keyboard Shortcuts
 
 Press <kbd>?</kbd> in the player to see this list.
 
@@ -79,11 +95,15 @@ Press <kbd>?</kbd> in the player to see this list.
 | <kbd>O</kbd> | Open files |
 | Click the time | Switch between elapsed and remaining time |
 
-## Privacy
+---
+
+## 🔒 Privacy
 
 Everything happens on your device. Files are read by your browser and never uploaded. Saved positions, speeds and thumbnails stay in your browser's storage and are forgotten after 30 days without use, or when you clear your browsing data. There are no accounts, analytics or ads.
 
-## Development
+---
+
+## 🚀 Development
 
 There is no build step: it's plain HTML, CSS and JavaScript modules.
 
@@ -93,7 +113,17 @@ cd Local-Video-Player
 npx serve .            # or any static file server, then open the printed URL
 ```
 
-To work on the extension, load the folder with **Load unpacked** (see above) and reload it after changes.
+To work on the extension, load the folder with **Load unpacked** (see [Installation](#-installation)) and reload it after changes.
+
+Pushing to `main` deploys the website through GitHub Actions. Pushing a `v*` tag publishes a release with the extension zip.
+
+### Tech Stack
+
+Plain HTML, CSS and JavaScript modules, with no framework. Built with Claude Code.
+
+---
+
+## 📁 Project Structure
 
 | Path | What it does |
 | --- | --- |
@@ -109,12 +139,14 @@ To work on the extension, load the folder with **Load unpacked** (see above) and
 | `scripts/pwa.js`, `sw.js`, `app.webmanifest` | Theme switching, offline support, install |
 | `manifest.json`, `scripts/background.js` | Chrome extension |
 
-Pushing to `main` deploys the website through GitHub Actions. Pushing a `v*` tag publishes a release with the extension zip.
+---
 
-## Contributing
+## 🤝 Contributing
 
 This is a personal project, but suggestions and pull requests are welcome. Please [open an issue](https://github.com/AbdulDevHub/Local-Video-Player/issues) first.
 
-## License
+---
+
+## 📄 License
 
 MIT. See [LICENSE](LICENSE).
